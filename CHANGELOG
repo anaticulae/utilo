@@ -1,6 +1,17 @@
 # CHANGELOG
 
 
+## v2.112.4 (2026-12-06)
+
+### Chores
+
+- **pyproject**: Lowercase dependency
+  ([`4e9de1c`](https://github.com/anaticulae/utilo/commit/4e9de1c80529da75f9111375bb1b2082765fd50b))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`ee01368`](https://github.com/anaticulae/utilo/commit/ee01368f8f12a4afb6aece64f7be9a2e52f061fe))
+
+
 ## v2.112.3 (2026-11-15)
 
 ### Bug Fixes
