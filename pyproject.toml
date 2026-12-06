@@ -14,8 +14,8 @@ authors = [
     { name = "Helmut Konrad Schewe", email = "helmutus@outlook.com" },
 ]
 dependencies = [
-    "filelock>=4.2.10,<5.0.0",
-    "utilosafe>=1.0.0,<2.0.0",
+    "filelock>=4.3.3,<5.0.0",
+    "utilosafe>=1.1.1,<2.0.0",
 ]
 keywords = []
 classifiers = [
@@ -40,9 +40,9 @@ utilo_tidy = "utilo.xyz.tidy:main"
 
 [project.optional-dependencies]
 dev = [
-    "pyyaml>=6.0.3,<7.0.0",
+    "pyyaml>=6.0.4,<7.0.0",
     "pytest-timeout>=2.4.0,<3.0.0",
-    "utilotest>=1.1.1,<2.0.0",
+    "utilotest>=1.2.0,<2.0.0",
     "iamraw>=4.95.1,<5.0.0",
 ]
 
