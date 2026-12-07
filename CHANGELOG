@@ -1,6 +1,39 @@
 # CHANGELOG
 
 
+## v2.113.0 (2026-12-07)
+
+### Bug Fixes
+
+- **cacher**: Adjust for new python version
+  ([`4a6a99c`](https://github.com/anaticulae/utilo/commit/4a6a99c54320fdeb561c458ee9a7d029b6aade01))
+
+- **utils**: Simplify code to ease control flow interpretation
+  ([`7e5df70`](https://github.com/anaticulae/utilo/commit/7e5df70b9db75fddca5acbb450562144a4e2fea3))
+
+### Chores
+
+- **docker**: Add missing file
+  ([`1d0223a`](https://github.com/anaticulae/utilo/commit/1d0223af7f37db4266e865989c6bd96aa382b86a))
+
+- **docker**: Avoid git error
+  ([`152d2de`](https://github.com/anaticulae/utilo/commit/152d2de2efedbfe532195aed8d74924b03fb6203))
+
+- **docker**: Upgrade docker base images
+  ([`65e512d`](https://github.com/anaticulae/utilo/commit/65e512dbf205174f20577180cbfd658749cad446))
+
+- **github**: Upgrade libs
+  ([`0ba24dc`](https://github.com/anaticulae/utilo/commit/0ba24dcefbcb3b36dcb04a1ef76f8677a5f8eb3f))
+
+- **pyproject**: Use higher python version
+  ([`02b6d7f`](https://github.com/anaticulae/utilo/commit/02b6d7f4cf1876f6455921d5d9c008ba35dfa4cf))
+
+### Features
+
+- **file**: Do not lock as default
+  ([`b12e365`](https://github.com/anaticulae/utilo/commit/b12e3652167cf32e74ae269b19cb9dd6e17b7e59))
+
+
 ## v2.112.4 (2026-12-06)
 
 ### Chores
