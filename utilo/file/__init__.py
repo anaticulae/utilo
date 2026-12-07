@@ -101,7 +101,7 @@ def file_create(
     content: str = '',
     private: bool = False,
     base: str | None = None,
-    lock: bool = True,
+    lock: bool = False,
 ):
     """Create file `path` with the content `content`
 
@@ -162,7 +162,7 @@ def file_create_binary(
     path: str,
     content: bytes = b'',
     private: bool = False,
-    lock: bool = True,
+    lock: bool = False,
 ):
     """Create file `path` with the content `content`
 
@@ -190,7 +190,7 @@ def file_read(
     path: str,
     size: int = -1,
     private: bool = False,
-    lock: bool = True,
+    lock: bool = False,
 ):
     with lock_file(path, lock=lock):
         utilo.exists_assert(path)
@@ -208,7 +208,7 @@ def file_read_binary(
     path: str,
     size: int = -1,
     private: bool = False,
-    lock: bool = True,
+    lock: bool = False,
 ) -> bytes:
     """Read binary file content"""
     with lock_file(path, lock=lock):
@@ -234,7 +234,7 @@ def file_replace(
     path: str,
     content: str,
     private: bool = False,
-    lock: bool = True,
+    lock: bool = False,
 ):
     """Replace file content.
 

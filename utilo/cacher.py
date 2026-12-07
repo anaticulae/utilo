@@ -96,6 +96,18 @@ _CacheInfo = collections.namedtuple(
 )
 
 
+def make_hashable(value):
+    # TODO: FIX FOR PYTHON 3.14 MAY REMOVE LATER?
+    if isinstance(value, dict):
+        return frozenset(
+            (make_hashable(k), make_hashable(v)) for k, v in value.items())
+    if isinstance(value, (list, tuple)):
+        return tuple(make_hashable(x) for x in value)
+    if isinstance(value, set):
+        return frozenset(make_hashable(x) for x in value)
+    return value
+
+
 def _lru_cache_wrapper(user_function, maxsize, _CacheInfo):  # pragma: no cover
     # Constants shared by all lru cache instances:
     sentinel = object()  # unique object used to signal cache misses
@@ -118,7 +130,7 @@ def _lru_cache_wrapper(user_function, maxsize, _CacheInfo):  # pragma: no cover
             return result
         # Size limited caching that tracks accesses by recency
         nonlocal root, hits, misses, full
-        key = make_key(args, kwds, None)
+        key = make_hashable(make_key(args, kwds, None))
         with lock:
             link = cache_get(key)
             if link is not None:

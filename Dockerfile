@@ -7,11 +7,14 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-FROM ghcr.io/anaticulae/baw:696994f
+FROM ghcr.io/anaticulae/baw:v1.90.5-5-g5786f27
 
 WORKDIR /var/install
 
-COPY pyproject.toml .
+COPY pyproject.toml LICENSE README .
+
+# TODO: REMOVE LATER?
+RUN git config --global --add safe.directory /var/workdir
 
 RUN pip install .[dev]
 RUN pip install .
