@@ -13,6 +13,9 @@ WORKDIR /var/install
 
 COPY pyproject.toml LICENSE README .
 
+# TODO: REMOVE LATER?
+RUN git config --global --add safe.directory /var/workdir
+
 RUN pip install .[dev]
 RUN pip install .
 
