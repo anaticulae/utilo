@@ -8,6 +8,7 @@
 #==============================================================================
 
 import collections
+import collections.abc
 import contextlib
 import inspect
 import math
@@ -16,7 +17,6 @@ import os
 import subprocess
 import sys
 import threading
-import typing
 
 import utilo
 
@@ -259,7 +259,7 @@ def determine_order(requirements, flats=True):
 
 
 @contextlib.contextmanager
-def chdir(path: str) -> typing.NoReturn:
+def chdir(path: str) -> collections.abc.Iterator[None]:
     """Contextmanager to change current working directory. Exceptions
     which where raised during accessing contextmanager are re-raised
     after changing current working directory back to origin.
@@ -281,10 +281,8 @@ def chdir(path: str) -> typing.NoReturn:
     try:
         os.chdir(path)
         yield
-    except Exception:
+    finally:
         os.chdir(before)
-        raise
-    os.chdir(before)
 
 
 @contextlib.contextmanager
