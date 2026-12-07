@@ -7,7 +7,7 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-FROM ghcr.io/anaticulae/baw:696994f
+FROM ghcr.io/anaticulae/baw:v1.90.5-5-g5786f27
 
 WORKDIR /var/install
 
