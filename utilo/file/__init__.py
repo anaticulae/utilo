@@ -637,6 +637,8 @@ def tmpdir(root, create: bool = True, trys: int = 10):
     if create:
         try:
             os.makedirs(path)
+        except PermissionError as err:
+            utilo.exitx(err)
         except OSError:
             return tmpdir(root, create=create, trys=trys - 1)
     # ease for the developer
