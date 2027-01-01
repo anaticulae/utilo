@@ -1,6 +1,30 @@
 # CHANGELOG
 
 
+## v2.114.0 (2027-01-01)
+
+### Chores
+
+- **github**: Upgrade recipe
+  ([`9c00490`](https://github.com/anaticulae/utilo/commit/9c004902cedac569384aa0f67d5e068f6ba30342))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`83c8c04`](https://github.com/anaticulae/utilo/commit/83c8c0459ae95192d6a50aa6be4fcc762fd8e242))
+
+### Documentation
+
+- **process**: Extend interface information
+  ([`59d4e6e`](https://github.com/anaticulae/utilo/commit/59d4e6eae2a98a3945c255179447af8d0596ab50))
+
+### Features
+
+- **file**: Extend logging information
+  ([`8e06919`](https://github.com/anaticulae/utilo/commit/8e06919b3e3d85e6f442a5bde094bfa2082bf38b))
+
+- **file**: Inform when file creation is not possible
+  ([`9af7645`](https://github.com/anaticulae/utilo/commit/9af7645ea876217b80b53ab29e2fdc791299068f))
+
+
 ## v2.113.0 (2026-12-07)
 
 ### Bug Fixes
