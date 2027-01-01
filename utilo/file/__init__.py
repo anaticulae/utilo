@@ -638,6 +638,7 @@ def tmpdir(root, create: bool = True, trys: int = 10):
         try:
             os.makedirs(path)
         except PermissionError as err:
+            utilo.log(utilo.run(f'ls -alR {root}'))
             utilo.exitx(err)
         except OSError:
             return tmpdir(root, create=create, trys=trys - 1)
