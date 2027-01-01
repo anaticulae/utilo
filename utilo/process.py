@@ -85,7 +85,10 @@ def run(
     return completed
 
 
-def exitx(msg='', returncode=utilo.utils.FAILURE):
+def exitx(
+    msg: str | bytes | OSError | PermissionError | Exception = '',
+    returncode=utilo.utils.FAILURE,
+):
     """End progam. Log optional exit message as failure or success."""
     if msg:
         if returncode:
